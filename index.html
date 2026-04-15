@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz IA - Vida 3.0</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <div class="start-screen" id="startScreen">
+        <div class="start-card">
+          <div class="badge">INICIAR ANÁLISE</div>
+          <h1>Explosão de Inteligência</h1>
+          <p>
+            Olá, bem-vindo. Este sistema foi desenvolvido para analisar suas
+            decisões diante do avanço da inteligência artificial.
+          </p>
+          <p>
+            Ao longo deste teste, você enfrentará cenários baseados em possíveis
+            futuros da humanidade. Suas escolhas revelarão seu perfil diante da
+            evolução da IA.
+          </p>
+          <p>Você está preparado?</p>
+          <button class="primary-button" id="startButton">
+            Iniciar Análise
+          </button>
+        </div>
+      </div>
+
+      <div class="card hidden" id="quizCard">
+        <header class="card-header">
+          <div class="badge">IA ANALYTICS</div>
+          <h1>Quiz Inteligência Artificial</h1>
+          <p>Capítulo 4 de Vida 3.0 - Explosion de Inteligência</p>
+        </header>
+
+        <div class="progress-row">
+          <div class="progress-info">
+            <span id="questionTracker">Pergunta 1 de 10</span>
+            <span id="scoreTracker">Pontuação: 0</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+        </div>
+
+        <main class="quiz-body">
+          <div class="question-panel">
+            <div class="question-label">Questão</div>
+            <h2 id="questionText">Carregando pergunta...</h2>
+          </div>
+
+          <div class="options" id="optionsContainer"></div>
+
+          <div class="ai-feedback" id="aiFeedback">
+            <div class="feedback-dot"></div>
+            <div class="feedback-dot"></div>
+            <div class="feedback-dot"></div>
+            <span id="feedbackText">Aguardando interação...</span>
+          </div>
+        </main>
+      </div>
+
+      <div class="final-screen hidden" id="resultScreen">
+        <div class="result-card">
+          <div class="result-badge">Relatório Final</div>
+          <h2 id="resultTitle">Analisando seu perfil...</h2>
+          <p id="resultMessage">
+            O sistema está processando seus resultados com cuidado.
+          </p>
+          <div class="score-circle">
+            <span id="finalScore">0</span>
+            <small>Pontos</small>
+          </div>
+          <button class="primary-button" id="restartButton">
+            Refazer Quiz
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <audio id="clickAudio" src="" preload="auto"></audio>
+    <script src="script.js"></script>
+  </body>
+</html>
